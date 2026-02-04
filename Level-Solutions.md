@@ -56,7 +56,5 @@ Not movable asset
 Color of duck lines up with test tube; number on duck butt lines up with sequence in cryptex solution
 Duckies should snap-to under a test tube
 
-Key from cryptex unlocks door
-
-Once they solve the puzzle it will reveal another code for a different key pad to open a door to go to the next level. 
+Key from cryptex unlocks door to go to the next level. 
 ```
