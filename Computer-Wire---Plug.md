@@ -1,4 +1,0 @@
-### Computer Wire + Plug: Sprint 2
-_Owned by Isabella Breaux_
-
-The desktop computer underneath the desk has one wire and plug extending from it. There is a black outlet to the left of the computer desk for the plug to snap to. The wire functionality and physics were made using the WireBuilder 1.0.1 package by Nico Garcia. The player will grab the plug off of the ground and bring it close to the outlet on the wall. Once the plug intercepts with the outlet's collider, the plug will snap to the wall. Once plugged in, there is a conditional statement to turn on the leftmost computer screen, prompting the user to login with credentials.
