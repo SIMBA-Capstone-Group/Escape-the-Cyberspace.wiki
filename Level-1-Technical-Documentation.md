@@ -1,0 +1,29 @@
+### Example
+*owned by Sadie Ann*
+This is what Example documentation looks like! Please order the documentation tidbits in the same order as the puzzle.
+```
+This is where you would put any code examples, IF YOU HAD ANY!!
+```
+## Environment
+### Lab Tables + General Ambience: Sprint 1
+*Owned by April Gauthreaux*
+---
+### Filing Cabinet: Sprint 2
+*Owned by Sadie Ann*
+The filing cabinet is an asset from the Fries and Seagull pack, and came with 1 cabinet mesh and 4 drawer meshes. In order to get these drawers to move, collision, rigidbody, and a configurable joint were created per drawer. A collider is also in the back to stop the drawer from going into the wall. The configurable joint was made to only move in the Z-axis for only a certain distance, and have 0 rotation.
+Within each drawer, there are 3 snap points with the paper filter. These snap points allow for a hint paper to snap into place and move with the drawer. That way, the cipher hints can be easily stored and retrieved by the player.
+As I am writing this, the drawers are still a WIP, as they don't pull out properly and tend to jump out of the boundaries.
+
+## Objects
+### Rubber Ducks + Duck Stand: Sprint 2
+*Owned by Sadie Ann*
+Scattered about the room are 5 rubber ducks, each of varying color. They react to gravity and can be lifted up. They are also a part of the duck filter. Underneath is a text object that will be used later for a puzzle. 
+On the lab table near the computer, there are 5 disks. These are snap points for the rubber ducks that turn them at a nearly 90 degree angle so as to show the bottom of the duck. This is for easier access to the text underneath.
+
+### Cryptex Object: Sprint 1/2
+*Owned by Sadie Ann*
+The cryptex object was fabricated in Blender (by me) and consists of two main parts: the lid and the body. Originally, the rings were made to be articulated, but the team decided it was best to implement this with a UI. The cryptex also has another point inside of it that isn't local to the object, but is rather a fixed joint. This is to track the cryptex's location.
+
+### Cryptex UI: Sprint 2
+*Owned by Sadie Ann*
+The cryptex UI is a worldspace-bound UI consisting of 11 buttons and 5 text meshes. For each text mesh, two buttons and one listener object are assigned. On button press, the text is incremented up or down, depending on the location of the button, by using a simple C# script. The last button is on the right side, and also has a listener object connected. On click, the five text meshes will be checked against the object's "CorrectAnswer." If they match, the listener will destroy the cryptex and spawn a key in the cryptex's location. Currently, nothing happens on fail.
