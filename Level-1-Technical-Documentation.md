@@ -36,10 +36,13 @@ The cryptex object was fabricated in Blender (by me) and consists of two main pa
 The cryptex UI is a worldspace-bound UI consisting of 11 buttons and 5 text meshes. For each text mesh, two buttons and one listener object are assigned. On button press, the text is incremented up or down, depending on the location of the button, by using a simple C# script. The last button is on the right side, and also has a listener object connected. On click, the five text meshes will be checked against the object's "CorrectAnswer." If they match, the listener will destroy the cryptex and spawn a key in the cryptex's location. Currently, nothing happens on fail.
 
 ### Computer Wire + Plug: Sprint 2
+
 _Owned by Isabella Breaux_
 
 The desktop computer underneath the desk has one wire and plug extending from it. There is a black outlet to the left of the computer desk for the plug to snap to. The wire functionality and physics were made using the WireBuilder 1.0.1 package by Nico Garcia. The player will grab the plug off of the ground and bring it close to the outlet on the wall. Once the plug intercepts with the outlet's collider, the plug will snap to the wall. Once plugged in, there is a conditional statement to turn on the leftmost computer screen, prompting the user to login with credentials.
 
 Sprint 3
+
 *Owned by Sadie Ann*
+
 The wire was given proper collisions and no longer snakes in main. As well as, the wire properly snaps to the socket, and will "turn the computer on." For any future wire issues, make sure the wire objects minus the socket are on a layer that is not allowed to collide with itself; this is found in Project Settings under Physics > Settings. It was also discovered here that in order for a socket interactor to work, the object in question must be able to collide with the snap point: also something to do with physics settings. 
