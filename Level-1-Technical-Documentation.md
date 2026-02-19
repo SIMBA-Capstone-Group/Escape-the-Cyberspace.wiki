@@ -10,13 +10,13 @@ This is where you would put any code examples, IF YOU HAD ANY!!
 *Owned by April Gauthreaux*
 
 ---
-### Filing Cabinet: Sprint 2
+### Filing Cabinet: Sprint 2/3
 
 *Owned by Sadie Ann*
 
 The filing cabinet is an asset from the Fries and Seagull pack, and came with 1 cabinet mesh and 4 drawer meshes. In order to get these drawers to move, collision, rigidbody, and a configurable joint were created per drawer. A collider is also in the back to stop the drawer from going into the wall. The configurable joint was made to only move in the Z-axis for only a certain distance, and have 0 rotation.
 Within each drawer, there are 3 snap points with the paper filter. These snap points allow for a hint paper to snap into place and move with the drawer. That way, the cipher hints can be easily stored and retrieved by the player.
-As I am writing this, the drawers are still a WIP, as they don't pull out properly and tend to jump out of the boundaries.
+In sprint 2, the drawer had a bug where it bounced and jittered rapidly when pulled beyond bounds. However, this was fixed by tweaking the contact distance from 0 to 1. 
 
 ## Objects
 ### Rubber Ducks + Duck Stand: Sprint 2
