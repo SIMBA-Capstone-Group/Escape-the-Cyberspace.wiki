@@ -16,7 +16,7 @@ This is where you would put any code examples, IF YOU HAD ANY!!
 
 The filing cabinet is an asset from the Fries and Seagull pack, and came with 1 cabinet mesh and 4 drawer meshes. In order to get these drawers to move, collision, rigidbody, and a configurable joint were created per drawer. A collider is also in the back to stop the drawer from going into the wall. The configurable joint was made to only move in the Z-axis for only a certain distance, and have 0 rotation.
 Within each drawer, there are 3 snap points with the paper filter. These snap points allow for a hint paper to snap into place and move with the drawer. That way, the cipher hints can be easily stored and retrieved by the player.
-In sprint 2, the drawer had a bug where it bounced and jittered rapidly when pulled beyond bounds. However, this was fixed by tweaking the contact distance from 0 to 1. 
+In sprint 2, the drawer had a bug where it bounced and jittered rapidly when pulled beyond bounds. However, this was fixed by tweaking the contact distance from 0 to 1. As well as, there was a second drawer added above the original, which is an exact copy of the original drawer. Currently, only the bottom two drawers of the cabinet can be pulled out; the others have no collision and cannot be messed with.
 
 ## Objects
 ### Rubber Ducks + Duck Stand: Sprint 2
@@ -44,3 +44,9 @@ The desktop computer underneath the desk has one wire and plug extending from it
 _Sprint 3: Owned by Sadie Ann_
 
 The wire was given proper collisions and no longer snakes in main. As well as, the wire properly snaps to the socket, and will "turn the computer on." For any future wire issues, make sure the wire objects minus the socket are on a layer that is not allowed to collide with itself; this is found in Project Settings under Physics > Settings. It was also discovered here that in order for a socket interactor to work, the object in question must be able to collide with the snap point: also something to do with physics settings. 
+
+### Help Papers: Sprint 3
+
+_Owned by Sadie Ann_
+
+Paper objects were taken from Fries and Seagull and were sized according to the filing cabinet drawers. Then, they were given a text mesh object, and the parent was set to the HelpPapers filter. In this way, the papers can snap into the filing cabinet drawers that were previously created. There are a total of 6 help papers.
