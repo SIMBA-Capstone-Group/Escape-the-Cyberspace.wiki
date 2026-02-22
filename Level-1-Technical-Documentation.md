@@ -11,6 +11,11 @@ This is where you would put any code examples, IF YOU HAD ANY!!
 *Owned by April Gauthreaux*
 
 
+### 5-Flask Stand: Sprint 3
+
+_Owned by Sadie Ann_
+
+The flask asset comes from Fries and Seagull. The five flasks are set up with sticky notes that have a TextMeshPro and a separate liquid. This is so that the liquid color and sticky note text can be changed. The color of the flask changes to the color of the rubber duckies; this is described better under the CryptexUI.
 
 ---
 ### Filing Cabinet: Sprint 2/3
@@ -22,11 +27,12 @@ Within each drawer, there are 3 snap points with the paper filter. These snap po
 In sprint 2, the drawer had a bug where it bounced and jittered rapidly when pulled beyond bounds. However, this was fixed by tweaking the contact distance from 0 to 1. As well as, there was a second drawer added above the original, which is an exact copy of the original drawer. Currently, only the bottom two drawers of the cabinet can be pulled out; the others have no collision and cannot be messed with.
 
 ## Objects
-### Rubber Ducks + Duck Stand: Sprint 2
+### Rubber Ducks + Duck Stand: Sprint 2/3
 *Owned by Sadie Ann*
 
 Scattered about the room are 5 rubber ducks, each of varying color. They react to gravity and can be lifted up. They are also a part of the duck filter. Underneath is a text object that will be used later for a puzzle. 
 On the lab table near the computer, there are 5 disks. These are snap points for the rubber ducks that turn them at a nearly 90 degree angle so as to show the bottom of the duck. This is for easier access to the text underneath.
+In sprint 3, the duck's colors and binaries were set to be randomized by the cryptex UI listener. The color also matches the flasks by the duck stand.
 
 ### Cryptex Object: Sprint 1/2
 *Owned by Sadie Ann*
@@ -59,10 +65,11 @@ public class DisableColliderOnAccess : MonoBehaviour
 }
 ```
 
-### Cryptex UI: Sprint 2
+### Cryptex UI: Sprint 2/3
 *Owned by Sadie Ann*
 
 The cryptex UI is a worldspace-bound UI consisting of 11 buttons and 5 text meshes. For each text mesh, two buttons and one listener object are assigned. On button press, the text is incremented up or down, depending on the location of the button, by using a simple C# script. The last button is on the right side, and also has a listener object connected. On click, the five text meshes will be checked against the object's "CorrectAnswer." If they match, the listener will destroy the cryptex and spawn a key in the cryptex's location. Currently, nothing happens on fail.
+In sprint 3, the UI listener was edited to fully initialize the puzzle. Here, all the target meshes (for coloring material) and text meshes are initialized and randomized so as to match the test tubes with the ducks, and the duck binary with the solution letter positioning. For future work, a random 5-letter string may be created instead of a hard-coded key. 
 
 ### Computer Wire + Plug: Sprint 2/3
 
