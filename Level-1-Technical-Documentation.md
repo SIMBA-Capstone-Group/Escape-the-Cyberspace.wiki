@@ -33,7 +33,7 @@ On the lab table near the computer, there are 5 disks. These are snap points for
 
 The cryptex object was fabricated in Blender (by me) and consists of two main parts: the lid and the body. Originally, the rings were made to be articulated, but the team decided it was best to implement this with a UI. The cryptex also has another point inside of it that isn't local to the object, but is rather a fixed joint. This is to track the cryptex's location.
 
-### Cryptex Reveal: Spring 2/3
+### Cryptex Reveal: Sprint 2/3
 *Owned by April Gauthreaux*
 
 The cryptex object will be reveal to users after inserting the correct code on the keypad on the wall. To do this create multiple Empty GameObjects with a box collider without Is Trigger clicked. Put enough of these to cover the roof and put the cryptex on the roof as well. One gameObject will have a script attached to it. The script will allow the cryptex to fall into the room after the correct code was entered. On the keypad asset, under the Keypad script, Events, and On Access Granted, drag the gameObject that has the script to the Object box, then click the function from the script.  
