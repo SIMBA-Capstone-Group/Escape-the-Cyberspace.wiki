@@ -70,8 +70,19 @@ public class DisableColliderOnAccess : MonoBehaviour
 ### Cryptex UI: Sprint 2/3
 *Owned by Sadie Ann*
 
-The cryptex UI is a worldspace-bound UI consisting of 11 buttons and 5 text meshes. For each text mesh, two buttons and one listener object are assigned. On button press, the text is incremented up or down, depending on the location of the button, by using a simple C# script. The last button is on the right side, and also has a listener object connected. On click, the five text meshes will be checked against the object's "CorrectAnswer." If they match, the listener will destroy the cryptex and spawn a key in the cryptex's location. Currently, nothing happens on fail.
-In sprint 3, the UI listener was edited to fully initialize the puzzle. Here, all the target meshes (for coloring material) and text meshes are initialized and randomized so as to match the test tubes with the ducks, and the duck binary with the solution letter positioning. For future work, a random 5-letter string may be created instead of a hard-coded key. 
+The cryptex UI is a worldspace-bound UI consisting of 11 buttons and 5 text meshes. For each text mesh, two buttons and one listener object are assigned. On button press, the text is incremented up or down, depending on the location of the button, by using a simple C# script. The last button is on the right side, and also has a listener object connected. On click, the five text meshes will be checked against the object's "CorrectAnswer." If they match, the listener will destroy the cryptex and spawn a key in the cryptex's location. 
+In sprint 3, the UI listener was edited to fully initialize the puzzle. Here, all the target meshes (for coloring material) and text meshes are initialized and randomized so as to match the test tubes with the ducks, and the duck binary with the solution letter positioning. For future work, a random 5-letter string may be created instead of a hard-coded key.
+
+### Lock Cryptex in hand: Sprint 3
+*Owned by April Gauthreaux*
+
+In sprint 3, a script was added to show the cryptex UI whenever the cryptex is grabbed and disappear when the cryptex is released. In this script a condition is also added to lock the cryptex in the hand that grabbed it. To release the cryptex the user has to pressed B / Y depending on what controller grabbed the cryptex. There is also an added message to tells the user what button to push to release the cryptex. Currently, when the left controller has the cryptex it is not allowed to grab anything else. However, if the right controller grabs it, it is able to grab more objects with the ray casting. This glitch will have to be fixed in a future sprint. 
+The script is added as a component to the main cryptex object, under Ui popup drag Cryptex UI, for Unlock Button Action -> Add Binding -> SecondaryButton [XR Controller], Hand Interactors: Left Interactor -> LeftGrabInteractable, Right Interactor -> RightGrabInteractable, and for Interaction Manager -> XR Interaction Manager. 
+
+### Check Cryptex Input: Sprint 3
+*Owned by April Gauthreaux
+
+In sprint 3, a script was added to check the input of th Cryptex UI. If the word inputted was incorrect the UI will flash red twice,show the word incorrect, and then go back the original frame. If the word inputted was correct the UI would flash green, show the word correct, and then the cryptex will disappear being replaced by a key. 
 
 ### Computer Wire + Plug: Sprint 2/3
 
