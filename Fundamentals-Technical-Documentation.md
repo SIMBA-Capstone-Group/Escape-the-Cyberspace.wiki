@@ -13,6 +13,16 @@ The hands of the VR character were made to grab objects when in close proximity.
 _Owned by McKinley Humble_
 
 The player's hands have raycast lines that will point further away from the player as if it were an extension of their pointer finger. It allows the player to have more range to pick up or manipulate objects. By pointing at an object that can be picked up, the player can press the trigger and the item will quickly move toward their hand without having to directly touch it with the hands of the VR character. It can do the same with fixed objects as well, however those will not be dragged into the player's hand; it will only move with the ray line as the player manipulates it. This is done by adding Ray Interactor components to each hand object, and setting the actions to the correct controller buttons. The setting that allows objects to fly into the hand when grab at a distance is Force Grab. Fixed objects will have a masking layer that allows them to be manipulated directly with the hand objects and the end of the ray line, but not be allowed to be Force Grabbed into the player's hands.
+
+### Hand Posing: Sprint 3
+
+_Owned by McKinley Humble_
+
+When the player uses the grip button (the bumper button on the front of the handle of the controller) to grab something, the hands will now change their pose to a closed fist, showing a better visual indication of something being grabbed, but also enhancing the visual experience of the game. The process for this is unique to the hand asset we used from mikeNspired's XRI Starter Kit. This creator made a custom Hand Poser that works separate from the given components that Unity's XR Interaction Toolkit uses. When using mikeNspired's LeftHand_Robot and RightHand_Robot prefabs, they automatically come with two scripts that we need: Hand Animator and XR Controller Buttons. We additionally need to add the Hand Poser script component. 
+
+The given poses are from mikeNspired's premade pose scripts. The Default and Animation Poses are set to Pose_Relax and Pose_Fist, respectively. These can be made the default poses for the Hand Poser script by pressing Set Default Pose and Set Animation Pose. Additionally, Has Animation Pose in the Hand Poser must be checkmarked. In the XR Controller Buttons script, On Gripped Pressed () has two added actions: HandAnimator.StartAnimationPosing and HandAnimator.SetAnimationValue. They both are set to their respective Hand_Robot prefab and set to Runtime Only, but the latter has the value of 1. The On Grip Released () only has the action HandAnimator.ReturnToDefaultPosing, which is also set to its respective Hand_Robot prefab and set to Runtime Only. It returns the hands back to what their default pose is.
+
+In order to be able to change the poses from the preset poses permanently, you must set these settings to one hand, and then go to the top of the Inspector window for the Hand_Robot prefab you are using. Then you click Overrides, and then click Apply All. This will make the changes not only permanent but mirror it all to the other hand automatically.
 ## Environment
 
 ## System
