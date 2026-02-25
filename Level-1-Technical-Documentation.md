@@ -105,9 +105,11 @@ Paper objects were taken from Fries and Seagull and were sized according to the 
 _Owned by Isabella Breaux_
 
 The "Visual Keyboard" asset (created by Martysh on the Unity Asset Store) provides the UI Keyboard for the Level 1 computer desk. It supports alphabet, alphanumeric characters, numbers, and uppercase characters utilizing Shift or CapsLock functionality. The Keyboard UI and all child objects must be set to the UI layer. The Keyboard’s UI Canvas must include both a Graphic Raycaster and a Tracked Device Graphic Raycaster to properly register keystrokes made with the VR controller’s main trigger and raycasting input.
+
 VisualKeyboard.cs is a script for the visual keyboard asset to manage keystroke inputs and feedback. It has the following input fields:
 * Ss Shift Hold: Toggles isShiftHold and enables the shiftIndicator UI image for CapsLock.
 * Input Text Label: Sends typed characters and backspace commands directly to the assigned textbox.
+
 LoginManager.cs is a script that handles password validation conditional logic for the Login Monitor. It has the following input fields: 
 * Password Input Field: The UI input field where the typed characters are stored and checked.
 * Atbash Canvas: The hidden canvas GameObject that activates to reveal the Atbash cipher PNG when the password is correct.
