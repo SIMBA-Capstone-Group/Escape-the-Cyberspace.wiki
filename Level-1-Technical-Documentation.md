@@ -11,7 +11,9 @@ This is where you would put any code examples, IF YOU HAD ANY!!
 
 *Owned by April Gauthreaux*
 
-April put text here pls
+The room and furniture placed was all from multiple different assets. All assets were gathered from unity asset store, search by "low poly ___" and filtered by price "free."
+
+-- will write more on how i decorated room
 
 ### 5-Flask Stand: Sprint 3
 
