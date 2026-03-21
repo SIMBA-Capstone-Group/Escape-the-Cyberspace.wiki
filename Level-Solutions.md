@@ -1,5 +1,7 @@
-# Level 1 Solution
 *Pulled straight from our planning docs*
+
+## Level 1 Solution
+
 ```
 Participants will be able to move around the room using teleportation. 
 Participants will fall into a laboratory by a tunnel chute. 
@@ -57,4 +59,24 @@ Color of duck lines up with test tube; number on duck butt lines up with sequenc
 Duckies should snap-to under a test tube
 
 Key from cryptex unlocks door to go to the next level. 
+```
+
+## Level 2 Solution
+
+```
+Enter in the officer room, they need to find credentials to each computer to get as much info as possible.
+Log in to all five computers
+One computer has information on the learning information that the players need for the puzzles and network stuff
+If they clone the wrong credentials they lose points and maybe get locked out of the door for a short time
+One computer drawer has the blank fob, and that computer is in charge of the rfid cloning info (device is in the water cooler)
+Admin computer to send the signal to leave the level/turn on power to elevator (END GOAL)
+One has a network schema 
+Other computer
+(5 total computers)
+Take the cloner and the fob and clone the fob
+Use that to get into the server room, Enter the decontamination chamber and then into server room
+Make sure all wires and ips are connected correctly based on ip schema in office room
+Fix wires that are eaten by rats
+This gives power to admin computer, which gives power to the elevator to pass the level 
+Need to look in html notes on one computer that tell you who is in charge of the elevator credentials, and so they need to clone that to be able to actually use the elevator (or a different puzzle)
 ```
