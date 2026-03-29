@@ -15,3 +15,15 @@ The break room is directly connected to the main office space through a door. Ac
 _Owned by April Gauthreaux_
 
 To enter the server room a vestibule was made from the main office space to the server room. Added two sci-fi doors at the ends of the vestibule. This asset was from MASH Virtual - Sci Fi Doors. 
+
+
+## Functionalities
+
+### RFID Cloner System: Sprint 5
+_Owned by Sadie Ann_
+
+For one of the puzzles, we decided on an RFID cloner. To get this whole system working, 4 different scripts are constantly communicating with each other. To begin, there is an overarching bridge, known as the RFIDListener, that controls communication between the devices. It also sets up the computer database by dynamically creating an entry for each item in the JSON file by cloning a prefab of a textbox and a button on the main computer UI. Each entry comes with a button that should assign that entry as the "selected employee." Also on start, it searches for the network security entry, and sets that as the correct ID. 
+Next, the RFIDReader is in charge of writing the chosen employee's ID to the RFID tag object. It has a spherical collider trigger that checks the object entered into it for the RFIDTag parent. If it's present, it will start a "scan sequence," and will cancel the sequence if the parent leaves its collider zone. If the device stays for the whole period, the selected employee's ID from the listener will be written to the parent's RFIDTagStorage. The RFIDTagStorage only has this storage variable in it.
+Finally, the GateAccessMachine holds the logic to open the doors to the vestibule. The script is on a cube collider trigger attached to the Gate Access parent. When it detects an RFID tag object parent within its collider, it will grab the tag's stored ID and grab the correct ID from the RFID listener. If the two match, the gate access will send a call to the doors to open. If not, nothing will happen currently.
+The doors, when this is received, will first check if they're already open. If not, they will, on update, change their vector position in relation to the speed in which the door is set to open.
+ 
