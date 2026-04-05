@@ -27,3 +27,11 @@ Next, the RFIDReader is in charge of writing the chosen employee's ID to the RFI
 Finally, the GateAccessMachine holds the logic to open the doors to the vestibule. The script is on a cube collider trigger attached to the Gate Access parent. When it detects an RFID tag object parent within its collider, it will grab the tag's stored ID and grab the correct ID from the RFID listener. If the two match, the gate access will send a call to the doors to open. If not, nothing will happen currently.
 The doors, when this is received, will first check if they're already open. If not, they will, on update, change their vector position in relation to the speed in which the door is set to open.
  
+## Objects
+
+### Rat Trader: Sprint 5
+_Owned by McKinley Humble_
+
+One puzzle in this level is that you have to find sticky notes around the level to log in to the computers. One sticky note can only be obtained in the server room after it has been unlocked. In the room there is an open air vent with a rat inside. To get the sticky note, you will have to take a slice of cheese from the Break Room and bring it to the rat, and it will give you the sticky note in return.
+
+This is done by first creating an enclosed box area in the server room wall, and then putting the airvent Object from Fries and Seagull's Ultimate Interior Package in a way that looks like its an open vent, and then coloring the walls of the inside of the box darker colors to look shadowed. The rat is an Object from the Origami Animals Pack by Runemark Studio. There is a short, cylinder Object called Cheese Circle that acts as the place to put the cheese object, which is also from the Ultimate Interior Pack, which is uses XR Socket Interactor to snap into place. When the cheese is snapped to the circle the first time, it triggers a script called SocketTeleporter. This is the script that teleports the sticky note to the Rat Note Location (which is right in front of the rat). The sticky note has the password on it with the TextMesh-Pro Object. The sticky note is an Object from the Low Poly Office Set #1 by VBN Productions. Before the sticky note is teleported, it sits on top of the vent ceiling right outside of the wall, unable to be seen by the player. 
