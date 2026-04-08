@@ -32,3 +32,9 @@ In order to be able to change the poses from the preset poses permanently, you m
 _Owned by Isabella Breaux_
 
 The SceneChanger script is written in C#. To use this script, create an object and add it to the scene. Click on the object in the Hierarchy tab, or inside the scene, and look at the Inspector tab. At the very bottom of the Inspector tab, click Add Component. Add the Box Collider and make sure there is a checkmark next to Is Trigger. Add another compenent and add the SceneChanger script. Rename your object to the level that you want the player to teleport to. When the player collides with your object, they will now teleport to the place that the object is named after.
+
+### Points Tracker: Sprint 5
+
+_Owned by Sadie Ann_
+
+The PointsSystem script keeps a metric of the "goodness" of a user's time in the level. It starts off at a certain value, and diminishes this value by 1% every few ticks. As well as, any incorrect answers to a puzzle can invoke the isIncorrect() function to remove 2% of the total points. 
