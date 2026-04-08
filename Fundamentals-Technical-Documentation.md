@@ -37,4 +37,4 @@ The SceneChanger script is written in C#. To use this script, create an object a
 
 _Owned by Sadie Ann_
 
-The PointsSystem script keeps a metric of the "goodness" of a user's time in the level. It starts off at a certain value, and diminishes this value by 1% every few ticks. As well as, any incorrect answers to a puzzle can invoke the isIncorrect() function to remove 2% of the total points. 
+The PointsSystem script keeps a metric of the "goodness" of a user's time in the level. It starts off at a certain value, and diminishes this value by 1% every few ticks. As well as, any incorrect answers to a puzzle can invoke the isIncorrect() function to remove 2% of the total points. When the final flag of the level is reached, the stopScoring() function can be invoked to stop the diminishing or removal of points, and write these points to a JSON file, so as to keep a list of previous scores. 
