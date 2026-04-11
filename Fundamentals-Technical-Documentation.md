@@ -38,3 +38,9 @@ The SceneChanger script is written in C#. To use this script, create an object a
 _Owned by Sadie Ann_
 
 The PointsSystem script keeps a metric of the "goodness" of a user's time in the level. It starts off at a certain value, and diminishes this value by 1% every few ticks. As well as, any incorrect answers to a puzzle can invoke the isIncorrect() function to remove 2% of the total points. When the final flag of the level is reached, the stopScoring() function can be invoked to stop the diminishing or removal of points, and write these points to a JSON file, so as to keep a list of previous scores. 
+
+### AutoDoor: Sprint 5
+
+_Owned by Isabella Breaux_
+
+The AutoDoor system is an event-driven physics trigger that automatically opens a door when the VR Player walks up to it. It works using an invisible TriggerZone with a collider that specifically listens for an object carrying a physical body and the "Player" tag, in this case, our VR character. Once it verifies the player has stepped inside, the script activates a time-based rotation to turn an invisible HingePivot object. Because the door model is set up as a child of this pivot, it swings open naturally along the hinge line. To set it up, create a HingePivot object at the door's edge to act as the parent for your door mesh, then attach the AutoDoor script to a TriggerZone and link that pivot in the Inspector. Make sure that the VR Player has the "Player" tag, a collider, and a Rigidbody set to "Is Kinematic" so the invisible trigger zone can detect the Player's presence.
