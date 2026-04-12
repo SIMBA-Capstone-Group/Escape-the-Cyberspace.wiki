@@ -26,6 +26,14 @@ For one of the puzzles, we decided on an RFID cloner. To get this whole system w
 Next, the RFIDReader is in charge of writing the chosen employee's ID to the RFID tag object. It has a spherical collider trigger that checks the object entered into it for the RFIDTag parent. If it's present, it will start a "scan sequence," and will cancel the sequence if the parent leaves its collider zone. If the device stays for the whole period, the selected employee's ID from the listener will be written to the parent's RFIDTagStorage. The RFIDTagStorage only has this storage variable in it.
 Finally, the GateAccessMachine holds the logic to open the doors to the vestibule. The script is on a cube collider trigger attached to the Gate Access parent. When it detects an RFID tag object parent within its collider, it will grab the tag's stored ID and grab the correct ID from the RFID listener. If the two match, the gate access will send a call to the doors to open. If not, nothing will happen currently.
 The doors, when this is received, will first check if they're already open. If not, they will, on update, change their vector position in relation to the speed in which the door is set to open.
+
+### Computer Login System: Sprint 5
+_Owned by Sadie Ann_
+On the 5 computers in the office area, each desktop can be logged into using the same visual keyboard and login manager as level 1. However, for this to work, the code was slightly updated for both: now, the visual keys on the keyboard must have a parent so it knows if it's target should be updated. As well as, the login manager's powered-on screens have been changed to an optional array, and a new option for a login-specific screen was added to disable the login screen after authentication. 
+
+### Network Schema Puzzle: Sprint 5
+_Schema and screen setup owned by Sadie Ann_
+The network schema seen in the game was created in Cisco Packet Tracer to reflect a realistic topology while still remaining as simple as possible. This schema was then placed as a computer screen for the network engineer's desktop, and a paper with fillable textboxes for dynamic IP assignments was also created.
  
 ## Objects
 
