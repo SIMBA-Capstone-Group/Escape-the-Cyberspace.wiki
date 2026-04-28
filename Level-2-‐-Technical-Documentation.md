@@ -35,16 +35,16 @@ On the 5 computers in the office area, each desktop can be logged into using the
 _Schema and screen setup owned by Sadie Ann_
 The network schema seen in the game was created in Cisco Packet Tracer to reflect a realistic topology while still remaining as simple as possible. This schema was then placed as a computer screen for the network engineer's desktop, and a paper with fillable textboxes for dynamic IP assignments was also created.
 
-### Elevator Puzzle: Sprint 6
-_Owned by McKinley Humble_
-
-The elevator door also use the RFID scanner puzzle, and requires the Project Manager credentials to open. However, power first needs to be directed to the elevator to allow the Elevator Access Machine to read any fob scans, which comes from the Admin computer. The doors will slide open when the correct credentials are used, using the Doors script that is used for the vestibule doors. In the back half of the elevator, there is a trigger collider that detects when the player enters the back half of the elevator, and triggers the ElevatorZoneTrigger script, which makes the doors close back again. They won't reopen, and the level ends. 
- 
-## Objects
-
 ### Rat Trader Puzzle: Sprint 5
 _Owned by McKinley Humble_
 
 One puzzle in this level is that you have to find sticky notes around the level to log in to the computers. One sticky note can only be obtained in the server room after it has been unlocked. In the room there is an open air vent with a rat inside. To get the sticky note, you will have to take a slice of cheese from the Break Room and bring it to the rat, and it will give you the sticky note in return.
 
 This is done by first creating an enclosed box area in the server room wall, and then putting the airvent Object from Fries and Seagull's Ultimate Interior Package in a way that looks like its an open vent, and then coloring the walls of the inside of the box darker colors to look shadowed. The rat is an Object from the Origami Animals Pack by Runemark Studio. There is a short, cylinder Object called Cheese Circle that acts as the place to put the cheese object, which is also from the Ultimate Interior Pack, which is uses XR Socket Interactor to snap into place. When the cheese is snapped to the circle the first time, it triggers a script called SocketTeleporter. This is the script that teleports the sticky note to the Rat Note Location (which is right in front of the rat). The sticky note has the password on it with the TextMesh-Pro Object. The sticky note is an Object from the Low Poly Office Set #1 by VBN Productions. Before the sticky note is teleported, it sits on top of the vent ceiling right outside of the wall, unable to be seen by the player. 
+
+### Elevator Puzzle: Sprint 6
+_Owned by McKinley Humble_
+
+The elevator door also use the RFID scanner puzzle, and requires the Project Manager credentials to open. However, power first needs to be directed to the elevator to allow the Elevator Access Machine to read any fob scans, which comes from the Admin computer. The doors will slide open when the correct credentials are used, using the Doors script that is used for the vestibule doors. In the back half of the elevator, there is a trigger collider that detects when the player enters the back half of the elevator, and triggers the ElevatorZoneTrigger script, which makes the doors close back again. They won't reopen, and the level ends.
+ 
+## Objects
