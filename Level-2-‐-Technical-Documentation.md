@@ -2,7 +2,7 @@
 ### Main Office Space
 _Owned by McKinley Humble_
 
-This is the main room of Level 2 and where the player spawns in. It contains 5 computer setups that will each serve a different function in the level. There are additional divider walls and decorations such as bookshelves, air vents, and trinkets to make the room look like a lived-in office space. All additional rooms branch off of this main room. The main layout and skeleton (walls, floor, and roof) assets was taken from iPoly3D - LowPolyy Server Room Props found on the Unity Asset Store. All room prefabs come from Fries and Seagull's Ultimate Interior Furniture Pack (Low Poly) – Household & Kitchen Props pack on the Unity Asset Store. 
+This is the main room of Level 2 and where the player spawns in. It contains 5 computer setups that will each serve a different function in the level. There are additional divider walls and decorations such as bookshelves, air vents, and trinkets to make the room look like a lived-in office space. All additional rooms branch off of this main room. The main layout and skeleton (walls, floor, and roof) assets was taken from iPoly3D - LowPolyy Server Room Props found on the Unity Asset Store. All room prefabs come from Fries and Seagull's Ultimate Interior Furniture Pack (Low Poly) – Household & Kitchen Props pack on the Unity Asset Store. There is an elevator door asset with additional walls on its other side, the asset from the Futuristic Security Door pack by Dantesly. This is where the player will need to enter to finish the level.
 
 ### Break Room
 _Owned by McKinley Humble_
@@ -34,10 +34,15 @@ On the 5 computers in the office area, each desktop can be logged into using the
 ### Network Schema Puzzle: Sprint 5
 _Schema and screen setup owned by Sadie Ann_
 The network schema seen in the game was created in Cisco Packet Tracer to reflect a realistic topology while still remaining as simple as possible. This schema was then placed as a computer screen for the network engineer's desktop, and a paper with fillable textboxes for dynamic IP assignments was also created.
+
+### Elevator Puzzle
+_Owned by McKinley Humble_
+
+The elevator door also use the RFID scanner puzzle, and requires the Project Manager credentials to open. However, power first needs to be directed to the elevator to allow the Elevator Access Machine to read any fob scans, which comes from the Admin computer. The doors will slide open when the correct credentials are used, using the Doors script that is used for the vestibule doors. In the back half of the elevator, there is a trigger collider that detects when the player enters the back half of the elevator, and triggers the ElevatorZoneTrigger script, which makes the doors close back again. They won't reopen, and the level ends. 
  
 ## Objects
 
-### Rat Trader: Sprint 5
+### Rat Trader Puzzle: Sprint 5
 _Owned by McKinley Humble_
 
 One puzzle in this level is that you have to find sticky notes around the level to log in to the computers. One sticky note can only be obtained in the server room after it has been unlocked. In the room there is an open air vent with a rat inside. To get the sticky note, you will have to take a slice of cheese from the Break Room and bring it to the rat, and it will give you the sticky note in return.
