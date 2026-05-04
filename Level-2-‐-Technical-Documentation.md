@@ -34,6 +34,7 @@ On the 5 computers in the office area, each desktop can be logged into using the
 ### Network Schema Puzzle: Sprint 5
 _Schema and screen setup owned by Sadie Ann_
 The network schema seen in the game was created in Cisco Packet Tracer to reflect a realistic topology while still remaining as simple as possible. This schema was then placed as a computer screen for the network engineer's desktop, and a paper with fillable textboxes for dynamic IP assignments was also created.
+In sprint 6, the script for the dynamic IPs was created. This script maintains each area as its own subnet as well. The IP generation for the services (green circle) are also carried over to sticky notes in the server room.
 
 ### Rat Trader Puzzle: Sprint 5
 _Owned by McKinley Humble_
@@ -47,4 +48,3 @@ _Owned by McKinley Humble_
 
 The elevator door also use the RFID scanner puzzle, and requires the Project Manager credentials to open. However, power first needs to be directed to the elevator to allow the Elevator Access Machine to read any fob scans, which comes from the Admin computer. The doors will slide open when the correct credentials are used, using the Doors script that is used for the vestibule doors. In the back half of the elevator, there is a trigger collider that detects when the player enters the back half of the elevator, and triggers the ElevatorZoneTrigger script, which makes the doors close back again. They won't reopen, and the level ends.
  
-## Objects
